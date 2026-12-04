@@ -1,0 +1,55 @@
+# Patient recordings, and anything made from them, never enter git (CLAUDE.md, Patient data)
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.avi
+*.wmv
+*.webm
+*.mts
+*.m2ts
+*.mpg
+*.mpeg
+*.vob
+*.dv
+*.dcm
+*.wav
+*.m4a
+*.mp3
+*.aac
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.bmp
+*.gif
+*.npz
+*.npy
+*.pt
+videos/
+footage/
+data/
+cache/
+out/
+# the map from a file to its case ID, and anything else private: never opened by Claude
+*.private.*
+*.source.json
+.env
+# figures drawn from synthetic data only may be committed
+!docs/figures/
+!docs/figures/**
+
+# local Claude Code state: its permission rules can name local folders
+.claude/settings.local.json
+.claude/worktrees/
+
+# environments and builds
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
